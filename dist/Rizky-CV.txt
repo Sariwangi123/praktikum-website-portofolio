@@ -1,4 +1,0 @@
-Rizky - Cloud Computing & DevOps Portfolio
-
-This placeholder CV is included so the Download CV button works in development and production.
-Replace this file with the final PDF CV before deployment.
